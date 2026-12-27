@@ -1,0 +1,12 @@
+
+Order_ID,Date,Product,Category,Price,Quantity
+101,2026-01-05,T-shirt,Tops,500,2
+102,2026-01-06,Jeans,Bottoms,1200,1
+103,2026-01-07,Dress,Dresses,,2
+104,2026-01-08,Shirt,Tops,800,
+105,2026-01-09,Jacket,Outerwear,2500,1
+106,2026-01-10,T-shirt,Tops,500,4
+106,2026-01-10,T-shirt,Tops,500,4
+107,2026-01-11,Jeans,Bottoms,-1200,2
+108,2026-01-12,Dress,Dresses,1500,1
+109,2026-01-13,Shirt,Tops,800,2

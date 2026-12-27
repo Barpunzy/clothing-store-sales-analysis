@@ -1,0 +1,9 @@
+,Order_ID,Date,Product,Category,Price,Quantity
+0,101,2026-01-05,T-shirt,Tops,500.0,2.0
+1,102,2026-01-06,Jeans,Bottoms,1200.0,1.0
+2,103,2026-01-07,Dress,Dresses,800.0,2.0
+3,104,2026-01-08,Shirt,Tops,800.0,2.0
+4,105,2026-01-09,Jacket,Outerwear,2500.0,1.0
+5,106,2026-01-10,T-shirt,Tops,500.0,4.0
+8,108,2026-01-12,Dress,Dresses,1500.0,1.0
+9,109,2026-01-13,Shirt,Tops,800.0,2.0
